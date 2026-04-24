@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AI Chat Exporter</title>
+    <link rel="stylesheet" href="styles/popup.css">
+  </head>
+  <body>
+    <main class="popup-shell">
+      <section class="hero">
+        <p class="eyebrow">AI Chat Exporter</p>
+        <h1>Export the active conversation</h1>
+        <p class="subtitle">Markdown and JSON output with code blocks, links, lists, and attachments when the page exposes them.</p>
+      </section>
+
+      <section class="status-card">
+        <p class="label">Detected page</p>
+        <p id="site-name" class="value">Checking...</p>
+        <p id="status-text" class="status">Waiting for the active tab.</p>
+      </section>
+
+      <section class="actions-grid">
+        <button id="download-md" class="action primary">Download Markdown</button>
+        <button id="download-json" class="action primary">Download JSON</button>
+        <button id="copy-md" class="action">Copy Markdown</button>
+        <button id="copy-json" class="action">Copy JSON</button>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
